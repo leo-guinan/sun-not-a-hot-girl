@@ -1,0 +1,382 @@
+{
+  "id": "sun-not-a-hot-girl",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@not_a_hot_girl Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_9f559c09d312",
+    "display_name": "not_a_hot_girl",
+    "user_id": "@not_a_hot_girl",
+    "description": "Community Archive-derived proof-of-search sun for @not_a_hot_girl.",
+    "document_count": 20376,
+    "word_count": 356284,
+    "active_days": 843,
+    "emissions": [
+      "Don",
+      "Think",
+      "Good",
+      "Want",
+      "Know",
+      "Love"
+    ],
+    "generated_at": "2026-06-27T16:50:02.983025+00:00",
+    "color": "#f59e0b",
+    "mass": 12.783
+  },
+  "planets": [
+    {
+      "id": "planet_54d1f7bdc6e8",
+      "name": "Don",
+      "summary": "Archive cluster around don: 17151 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "don",
+        "lol",
+        "too",
+        "mechanical_monk",
+        "yoltartar"
+      ],
+      "artifacts": [
+        {
+          "id": "art_dc1eefc3fc59",
+          "title": "Don receipt from 2024-03-15",
+          "excerpt": "Unironically there's something deep and spiritually advanced about this https://t.co/7VkUHydxYJ",
+          "source_document_id": "1768610093753335850",
+          "timestamp": "2024-03-15T12:08:00+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1768610093753335850",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, lol, too, mechanical_monk."
+        },
+        {
+          "id": "art_d5b268058323",
+          "title": "Don receipt from 2022-09-12",
+          "excerpt": "Hate so much how every \"leave your 9-5\" narrative ends with the guy making a living by \"freelancing,\" \"consulting,\" and making money from a beach in Bali by teaching other ppl how to freelance, consult, and make money from a beach in Bali by teaching other people how to-",
+          "source_document_id": "1569188158310588416",
+          "timestamp": "2022-09-12T04:56:25+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1569188158310588416",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, lol, too, mechanical_monk."
+        },
+        {
+          "id": "art_0dd41e7e74df",
+          "title": "Don receipt from 2024-10-30",
+          "excerpt": "I stayed with every ex for too long and I stayed at every job too long and I stayed in every city too long and for each of these past unhappinesses I cry to my past self, you lived like this?? How?? please believe me, it can be so much better. this pain isn't necessary",
+          "source_document_id": "1851749769506623635",
+          "timestamp": "2024-10-30T22:15:23+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1851749769506623635",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, lol, too, mechanical_monk."
+        },
+        {
+          "id": "art_35d22874fc2e",
+          "title": "Don receipt from 2023-01-15",
+          "excerpt": "LOL \n\nJesus F Christ https://t.co/jRsIIEpRDd",
+          "source_document_id": "1614431410865213440",
+          "timestamp": "2023-01-15T01:16:57+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1614431410865213440",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, lol, too, mechanical_monk."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_a9fa7eb09a5d",
+      "proof_score": 1,
+      "mass": 37.487,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_570c6087ec8f",
+      "name": "Think",
+      "summary": "Archive cluster around think: 906 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "think",
+        "good",
+        "way",
+        "too",
+        "time"
+      ],
+      "artifacts": [
+        {
+          "id": "art_8482acb70586",
+          "title": "Think receipt from 2025-02-09",
+          "excerpt": "HOW I LEARNED TO START YAPPING AND LOVE THE AI:\n\nI've had way more success lately talking to the AIs, eg for emotional support or troubleshooting health problems!\n\nBut I had to make a huge shift in how I communicate which came VERY unnaturally to me; I think that's why I was so… https://t.co/1HY79VYpaL",
+          "source_document_id": "1888615098261934498",
+          "timestamp": "2025-02-09T15:45:02+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1888615098261934498",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, good, way, too."
+        },
+        {
+          "id": "art_002af3dc5531",
+          "title": "Think receipt from 2024-01-11",
+          "excerpt": "I think hippies sometimes repel me, in spite of ostensibly offering what I want (space-holding &amp; an aura of peace), bc often there's no strength or substance behind their serenity: they project the signifiers of an aura, without the nervous system to back it up",
+          "source_document_id": "1745499891571282332",
+          "timestamp": "2024-01-11T17:36:18+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1745499891571282332",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, good, way, too."
+        },
+        {
+          "id": "art_9863fa7e7eea",
+          "title": "Think receipt from 2023-08-16",
+          "excerpt": "still think it should be in the open, though. Integrate a little horror, as a treat",
+          "source_document_id": "1691838441405698320",
+          "timestamp": "2023-08-16T15:44:51+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1691838441405698320",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, good, way, too."
+        },
+        {
+          "id": "art_004f8c1f7aaa",
+          "title": "Think receipt from 2024-11-27",
+          "excerpt": "this is kind of a dumb thing to model wrong because the actual thing is not even that complicated. And kids can handle more complicated stuff than you think!! https://t.co/zoWtrwl4PO",
+          "source_document_id": "1861810247301533749",
+          "timestamp": "2024-11-27T16:32:08+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1861810247301533749",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, good, way, too."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_fe5d4e8776b1",
+      "proof_score": 1,
+      "mass": 30.816,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_a8b55ba05e2f",
+      "name": "Good",
+      "summary": "Archive cluster around good: 710 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "good",
+        "thing",
+        "know",
+        "things",
+        "feel"
+      ],
+      "artifacts": [
+        {
+          "id": "art_7f353f4fd1f0",
+          "title": "Good receipt from 2024-11-08",
+          "excerpt": "and I'd ask myself if I could use a good hug right now, and the answer was ALWAYS yes\nand just like that the craving would vanish? (probably there was an intermediate step of me mentally giving myself a hug)",
+          "source_document_id": "1855030820605440160",
+          "timestamp": "2024-11-08T23:33:07+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1855030820605440160",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, thing, know, things."
+        },
+        {
+          "id": "art_0b583b8b8e78",
+          "title": "Good receipt from 2024-01-11",
+          "excerpt": "I thought I was \"\"\"depressed\"\"\" and lacked \"\"\"agency\"\"\" and this story made me feel good in some ways but all of that was blown away into pathetic ridiculous insignificance when I discovered i just needed to be fucking held https://t.co/KbPq0sALOM",
+          "source_document_id": "1745525878493270328",
+          "timestamp": "2024-01-11T19:19:34+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1745525878493270328",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, thing, know, things."
+        },
+        {
+          "id": "art_ce4aa52fb31a",
+          "title": "Good receipt from 2023-11-04",
+          "excerpt": "We need 2 diff words for \"empathy\" (good theory of mind, can predict how another person feels) and \"empathy\" (feels deeply for another person when you know/hear about what they're feeling)\n\nImo the second is actually \"empathy\" but ppl use the first definition a lot and it irks me",
+          "source_document_id": "1720718776314847603",
+          "timestamp": "2023-11-04T08:25:00+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1720718776314847603",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, thing, know, things."
+        },
+        {
+          "id": "art_5941a413d5ca",
+          "title": "Good receipt from 2023-08-15",
+          "excerpt": "[bf is great] Ok better lock this one down this is as good as it gets\n\n[next bf is even better] Ok better lock this one down this is as good as it gets\n\n[next bf is even better] Ok better lock this one down this is as good as it gets\n\n[next bf is even better] Ok better lock https://t.co/DCk29VGbYW",
+          "source_document_id": "1691380503633379328",
+          "timestamp": "2023-08-15T09:25:11+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1691380503633379328",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, thing, know, things."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_c552ed56af96",
+      "proof_score": 1,
+      "mass": 29.429,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_d353571e63df",
+      "name": "Want",
+      "summary": "Archive cluster around want: 516 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "want",
+        "see",
+        "thing",
+        "know",
+        "maybe"
+      ],
+      "artifacts": [
+        {
+          "id": "art_e4cb6c0cda5b",
+          "title": "Want receipt from 2024-11-16",
+          "excerpt": "Thread of basically magical things it is actually possible to teach yourself:\n\n(I definitely want to add to this thread, please send me more!!)\n\n(Also if anyone has permanently improved their working memory plz tell me about it) https://t.co/YyuCltfHRF https://t.co/JMPXiInmTB",
+          "source_document_id": "1857656850537214119",
+          "timestamp": "2024-11-16T05:28:01+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1857656850537214119",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: want, see, thing, know."
+        },
+        {
+          "id": "art_c5a204223238",
+          "title": "Want receipt from 2024-01-05",
+          "excerpt": "I just want a life (a job, a husband, an existence) where I can be honest\n\nFor once in my fucking life I want to be honest",
+          "source_document_id": "1743321685053374845",
+          "timestamp": "2024-01-05T17:20:53+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1743321685053374845",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: want, see, thing, know."
+        },
+        {
+          "id": "art_15e3a65f520e",
+          "title": "Want receipt from 2022-09-12",
+          "excerpt": "\"Coaching\" \"blogging\" \"writing\" \"podcasting\" \"paid speaking\" projects\n\nI want to leave my 9-5 but these options also make me want to vomit and then KMS",
+          "source_document_id": "1569188160739119104",
+          "timestamp": "2022-09-12T04:56:26+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1569188160739119104",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: want, see, thing, know."
+        },
+        {
+          "id": "art_a58ed0b6a81b",
+          "title": "Want receipt from 2024-11-17",
+          "excerpt": "I want to be less neurotic (ie can have bad feelings BUT remember that they will pass, see the bigger picture).\n\nCan you tell me a story about how you became way less neurotic, WITHOUT meditation?\n\nIf you \"just decided,\" can you describe how it was right after you decided?\n\n+ https://t.co/x3wJ3uXd3R https://t.co/ukhUiQ4XmH",
+          "source_document_id": "1858140772932948060",
+          "timestamp": "2024-11-17T13:30:57+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1858140772932948060",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: want, see, thing, know."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_0489483ac6e5",
+      "proof_score": 0.975,
+      "mass": 29.017,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_fae15bdfe342",
+      "name": "Know",
+      "summary": "Archive cluster around know: 473 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "know",
+        "didn",
+        "way",
+        "time",
+        "now"
+      ],
+      "artifacts": [
+        {
+          "id": "art_a3eeff9074a6",
+          "title": "Know receipt from 2024-01-29",
+          "excerpt": "Literal life hack: did you know that if you sleep enough hours your life will reset to your favorite checkpoint?\n\nIf it’s not working for you you didn’t sleep enough hours. Just one more, just one more, just one more..just one more",
+          "source_document_id": "1751965405059367170",
+          "timestamp": "2024-01-29T13:47:57+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1751965405059367170",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: know, didn, way, time."
+        },
+        {
+          "id": "art_189abad33594",
+          "title": "Know receipt from 2023-02-14",
+          "excerpt": "SF day 4: possibly the best way to be in the bay area social scene is to not know or care anything about tech so you are absolutely unfazed upon meeting legends and can just be your normal weird-gremlin-who-charms-at-parties self",
+          "source_document_id": "1625597070165041152",
+          "timestamp": "2023-02-14T20:45:18+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1625597070165041152",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: know, didn, way, time."
+        },
+        {
+          "id": "art_f5b88159b78b",
+          "title": "Know receipt from 2023-11-10",
+          "excerpt": "I once had a friend with the biggest working vocabulary I’ve ever seen, in whose mouth GRE words were elegantly slangy. She carried them with grace and cool and mixed them easily with slang, spun speech into a stunning vernacular. She loved words.\n\nAlso the biggest stoner I know https://t.co/ubUU2ooxJz",
+          "source_document_id": "1722829567629365555",
+          "timestamp": "2023-11-10T04:12:32+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1722829567629365555",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: know, didn, way, time."
+        },
+        {
+          "id": "art_ac99bda88f11",
+          "title": "Know receipt from 2023-06-30",
+          "excerpt": "you know when you're ashamed of something and maybe you even tell some people about it, but it's so easy to do so in a casual, off-hand way that doesn't actually reveal the vulnerable depths of your shame? when your humor fig-leafs the very real black hole inside you?",
+          "source_document_id": "1674786581465698304",
+          "timestamp": "2023-06-30T14:26:51+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1674786581465698304",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: know, didn, way, time."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_a9761ac6e231",
+      "proof_score": 0.966,
+      "mass": 28.378,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_6aa88f0090a6",
+      "name": "Love",
+      "summary": "Archive cluster around love: 620 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "love",
+        "see",
+        "hear",
+        "thank",
+        "other"
+      ],
+      "artifacts": [
+        {
+          "id": "art_58235511eb42",
+          "title": "Love receipt from 2024-11-08",
+          "excerpt": "I basically magicked away my sugar cravings in a single moment when i read Gabor Maté saying heroin addicts say heroin feels like a warm bath or a hug or someone you love taking care of you. And I remembered it every time I craved sugar,",
+          "source_document_id": "1855030818676392018",
+          "timestamp": "2024-11-08T23:33:06+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1855030818676392018",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: love, see, hear, thank."
+        },
+        {
+          "id": "art_04089932db38",
+          "title": "Love receipt from 2022-11-22",
+          "excerpt": "Why does unconditional love go from being an absolute necessity in childhood to something unthinkable, totally unreasonable to expect, in adulthood? When does that shift happen?",
+          "source_document_id": "1595005698718449665",
+          "timestamp": "2022-11-22T10:46:07+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1595005698718449665",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: love, see, hear, thank."
+        },
+        {
+          "id": "art_7bfa8764eff2",
+          "title": "Love receipt from 2024-11-09",
+          "excerpt": "But crucially, I have made peace with that too! and that reduction of shame around my crutches *also* diminishes the cravings, by ultimately contributing to the underlying need (providing myself with understanding, love, and support).",
+          "source_document_id": "1855047926101246175",
+          "timestamp": "2024-11-09T00:41:05+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1855047926101246175",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: love, see, hear, thank."
+        },
+        {
+          "id": "art_fb965b64b8c9",
+          "title": "Love receipt from 2022-12-21",
+          "excerpt": "To his credit, he DID love me no matter what. Just handled crazy me very poorly :)",
+          "source_document_id": "1605445772094230528",
+          "timestamp": "2022-12-21T06:11:14+00:00",
+          "url": "https://x.com/not_a_hot_girl/status/1605445772094230528",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: love, see, hear, thank."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_caa4caebfee9",
+      "proof_score": 0.993,
+      "mass": 28.485,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
